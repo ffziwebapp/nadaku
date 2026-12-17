@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">NadaKu</string>
+    <string name="title_activity_main">NadaKu</string>
+    <string name="package_name">id.nadaku.belajarmusik</string>
+    <string name="custom_url_scheme">id.nadaku.belajarmusik</string>
+</resources>

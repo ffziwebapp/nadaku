@@ -1,0 +1,7 @@
+{
+  "appId": "id.nadaku.belajarmusik",
+  "appName": "NadaKu",
+  "webDir": "www",
+  "android": { "allowMixedContent": false },
+  "server": { "androidScheme": "https" }
+}
